@@ -1,0 +1,22 @@
+<mvc:View controllerName="project1.controller.FioriApp1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:tnt="sap.tnt">
+    <Page id="page" title="{i18n>title}">
+    <content>
+        <Text id="_IDGenText" text="hello!!!!!!!!!!!!!!!!"></Text>
+        	<Button id="_IDGenButton" text="Click" press="onPress" />
+		
+            <tnt:NavigationList
+		id="navigationList"
+		width="320px"
+		selectedKey="subItem3">
+		<tnt:NavigationListItem id="_IDGenNavigationListItem" text="Item 1" key="rootItem1" icon="sap-icon://employee">
+			<tnt:NavigationListItem id="_IDGenNavigationListItem5" text="Item 1" />
+			<tnt:NavigationListItem id="_IDGenNavigationListItem1" text="Item 2" />
+			<tnt:NavigationListItem text="Sub Item 3" id="subItemThree" key="Item 3" />
+		</tnt:NavigationListItem>
+	</tnt:NavigationList>
+    </content>
+    </Page>
+</mvc:View>
